@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verinais"
+version = "0.1.0"
+description = "Signal Temporal Logic-guided neural architecture search reference implementation"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Khurram Khalil" },
+  { name = "Khaza Anuarul Hoque" }
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10"
+]
+
+[project.optional-dependencies]
+benchmark = [
+  "nats-bench>=1.3",
+  "torch>=2.0",
+  "torchvision>=0.15"
+]
+monitor = [
+  "rtamt>=0.3"
+]
+
+[tool.setuptools]
+packages = ["stl_nas", "stl_nas.algorithms", "data", "hardware", "experiments"]
+

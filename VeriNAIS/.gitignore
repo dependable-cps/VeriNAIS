@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Local benchmark datasets and generated outputs
+data/nasbench201/
+results/
+artifacts/
+*.json
+*.csv
+
+# Model and deployment byproducts
+*.pth
+*.pt
+*.onnx
+*.engine
+*.trt
+*.plan
+*.tegrastats
+*.log
+
